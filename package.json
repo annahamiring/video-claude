@@ -1,0 +1,23 @@
+{
+  "name": "double-es-legacy-logo-bug",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated logo bug for Double Es Legacy Studio (Remotion)",
+  "scripts": {
+    "prep": "python3 scripts/prepare_assets.py",
+    "studio": "remotion studio",
+    "render": "remotion render LogoBug out/Double_ES_Legacy_Studio_Animated_Logo_Bug.mp4"
+  },
+  "dependencies": {
+    "@fontsource/exo-2": "^5.3.1",
+    "@fontsource/orbitron": "^5.3.1",
+    "@remotion/cli": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
